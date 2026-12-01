@@ -9,3 +9,4 @@ crash.log
 __pycache__/
 .venv/
 sbom.cdx.json
+.dr-failure-at

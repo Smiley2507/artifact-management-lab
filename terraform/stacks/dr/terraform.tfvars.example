@@ -1,0 +1,2 @@
+# Set to true before `terraform destroy` to lift deletion protection and vault guards.
+teardown_mode = false
